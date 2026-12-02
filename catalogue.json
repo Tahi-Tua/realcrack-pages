@@ -1,0 +1,47 @@
+{
+  "featured": "shadow-fight-3",
+  "profiles": [
+    {
+      "id": "war-sniper",
+      "title": "War Sniper",
+      "genre": "Tir",
+      "gameVersion": "500221",
+      "versionKind": "build",
+      "release": 7,
+      "architecture": "ARM64",
+      "description": "Un jeu de tir centré sur les missions de précision et les engagements à distance.",
+      "cover": "war-sniper.webp"
+    },
+    {
+      "id": "evil-lands",
+      "title": "Evil Lands",
+      "genre": "RPG",
+      "gameVersion": "4.5.6",
+      "release": 6,
+      "architecture": "ARM64",
+      "description": "Un RPG d’action et de fantasy où l’exploration mène des forêts aux ruines et aux donjons.",
+      "cover": "evil-lands.webp"
+    },
+    {
+      "id": "project-deadzone",
+      "title": "Project Deadzone",
+      "genre": "Survie",
+      "gameVersion": "1.0.26",
+      "release": 5,
+      "architecture": "ARM64",
+      "description": "Un jeu d’action et de survie dans un univers post-apocalyptique.",
+      "cover": "project-deadzone.webp"
+    },
+    {
+      "id": "shadow-fight-3",
+      "title": "Shadow Fight 3",
+      "genre": "Combat",
+      "gameVersion": "1.46.2",
+      "release": 12,
+      "architecture": "ARM64",
+      "description": "Un jeu de combat où se croisent arts martiaux, armes et techniques d’ombre.",
+      "cover": "shadow-fight-3.webp",
+      "heroImage": "shadow-fight-3-hero.webp"
+    }
+  ]
+}

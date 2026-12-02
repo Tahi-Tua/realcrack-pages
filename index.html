@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#101211">
+  <meta name="description" content="Explore les profils de jeu Android RealCrack et consulte les versions de jeu et les révisions référencées.">
+  <title>RealCrack — Profils de jeu Android</title>
+  <link rel="icon" href="./assets/icon.png" type="image/png">
+  <link rel="stylesheet" href="./assets/site.css">
+  <script type="module" src="./assets/site.js"></script>
+</head>
+<body>
+  <a class="skip" href="#catalogue">Aller au catalogue</a>
+  <header class="masthead">
+    <div class="shell masthead-inner">
+      <a class="brand" href="#accueil" aria-label="RealCrack, accueil">
+        <img src="./assets/icon.png" width="34" height="34" alt="">
+        <span>REAL<span>CRACK</span></span>
+      </a>
+      <nav class="navigation" aria-label="Navigation principale">
+        <a href="#accueil" data-nav="accueil">À la une</a>
+        <a href="#catalogue" data-nav="catalogue">Catalogue</a>
+      </nav>
+      <button class="quick-search" type="button" aria-label="Rechercher un profil" aria-keyshortcuts="/" disabled>
+        <span class="search-icon" aria-hidden="true"></span>
+        <span class="quick-label">Rechercher</span>
+        <kbd aria-hidden="true">/</kbd>
+      </button>
+    </div>
+  </header>
+
+  <main id="accueil" class="shell">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-art" id="hero-art"></div>
+      <div class="hero-copy">
+        <p class="eyebrow"><span aria-hidden="true"></span><span id="hero-label">Catalogue Android</span></p>
+        <h1 id="hero-title">Profils de jeu</h1>
+        <p id="hero-description">Retrouve les versions et les révisions des profils Android RealCrack.</p>
+        <div class="hero-actions">
+          <a id="hero-profile" class="button button-primary" href="#catalogue" hidden>Voir le profil</a>
+          <a id="hero-catalogue" class="button button-secondary" href="#catalogue">Explorer le catalogue</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="catalogue" class="catalogue" aria-labelledby="catalogue-title">
+      <div class="catalogue-heading">
+        <div>
+          <h2 id="catalogue-title">Catalogue des profils</h2>
+          <p>Versions de jeu et révisions des profils Android.</p>
+        </div>
+        <label class="search-field">
+          <span class="search-icon" aria-hidden="true"></span>
+          <span class="sr-only">Rechercher un jeu, un genre ou une version</span>
+          <input type="search" id="catalogue-search" placeholder="Rechercher un jeu…" maxlength="120" autocomplete="off" disabled>
+        </label>
+      </div>
+      <noscript><p class="notice">Active JavaScript pour consulter le catalogue.</p></noscript>
+      <div class="catalogue-controls" hidden>
+        <div class="filters" role="group" aria-label="Genres" id="genres"></div>
+        <p class="result-count" id="result-count" role="status"></p>
+      </div>
+      <div class="profile-grid" id="profile-grid"></div>
+      <div class="notice" id="notice">
+        <p id="notice-text" role="status">Chargement du catalogue…</p>
+        <button class="button button-secondary" id="notice-action" type="button" hidden></button>
+      </div>
+      <p class="notice" id="missing-profile" role="status" hidden></p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="shell footer-inner">
+      <span>REALCRACK <span class="footer-separator" aria-hidden="true">·</span> Catalogue Android</span>
+      <a href="#accueil">Retour en haut</a>
+    </div>
+  </footer>
+
+  <dialog id="profile-dialog" aria-labelledby="dialog-title" aria-describedby="dialog-description">
+    <div class="dialog-panel">
+      <div id="dialog-art" class="dialog-art"></div>
+      <button type="button" class="dialog-close" aria-label="Fermer la fiche" autofocus><span aria-hidden="true">×</span></button>
+      <div class="dialog-content">
+        <p class="dialog-genre" id="dialog-genre"></p>
+        <h2 id="dialog-title"></h2>
+        <p id="dialog-description"></p>
+        <dl class="facts">
+          <div><dt id="dialog-version-label">Version du jeu</dt><dd id="dialog-version"></dd></div>
+          <div><dt>Révision du profil</dt><dd id="dialog-release"></dd></div>
+          <div><dt>Plateforme</dt><dd id="dialog-platform"></dd></div>
+        </dl>
+        <button class="button button-secondary" id="copy-profile" type="button">Copier le lien</button>
+        <p id="copy-status" class="copy-status" role="status"></p>
+        <label class="copy-fallback" id="copy-fallback" hidden>
+          <span class="sr-only">Lien de la fiche</span>
+          <input type="url" readonly>
+        </label>
+      </div>
+    </div>
+  </dialog>
+
+  <template id="profile-card">
+    <article class="card">
+      <a class="card-link">
+        <div class="card-art"><span class="card-genre"></span></div>
+        <div class="card-body">
+          <h3></h3>
+          <span class="card-open">Voir le profil</span>
+          <p class="card-meta"><span class="card-version"></span><span class="card-release"><span aria-hidden="true">·</span> <span class="card-revision"></span></span></p>
+        </div>
+      </a>
+    </article>
+  </template>
+</body>
+</html>
